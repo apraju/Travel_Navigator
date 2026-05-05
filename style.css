@@ -1,0 +1,51 @@
+
+body, html {
+  height: 100%;
+}
+
+#map {
+  width: 100%;
+  height: calc(100vh - 56px);
+}
+
+.sidebar {
+  height: calc(100vh - 56px);
+  overflow-y: auto;
+}
+
+.route-card {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  width: 320px;
+  z-index: 1000;
+}
+
+.destination-btn {
+  transition: 0.3s ease;
+}
+
+.destination-btn:hover,
+.destination-btn.active {
+  transform: scale(1.02);
+}
+
+.dark-mode {
+  background: #121212;
+  color: white;
+}
+
+.dark-mode .sidebar {
+  background: #1f1f1f !important;
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    height: auto;
+  }
+
+  .route-card {
+    width: 90%;
+    left: 5%;
+  }
+}
